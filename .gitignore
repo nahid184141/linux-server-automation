@@ -1,14 +1,4 @@
 
-# Ignore monitoring logs
-logs/*
-!logs/.gitkeep
-
-# Ignore backup archives
-backups/*
-!backups/.gitkeep
-
-# Ignore log files
-*.log
 
 # Ignore environment variables
 .env

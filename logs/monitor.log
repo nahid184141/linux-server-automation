@@ -1,0 +1,18 @@
+===== SERVER MONITORING: 2026-12-15 02:06:33 =====
+CPU Load:
+ 02:06:33 up 27 min,  1 user,  load average: 0.81, 0.64, 0.38
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.0Gi       127Mi        75Mi       1.3Gi       1.3Gi
+Swap:          3.0Gi        33Mi       3.0Gi
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        19G   11G  7.3G  59% /
+Top 5 Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ubuntu      3941 17.9 16.2 12004296 564248 ?     Sl   02:04   0:25 /snap/firefox/8763/usr/lib/firefox/firefox
+ubuntu      4603 14.2 16.4 7440012 573448 ?      Sl   02:04   0:18 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:48211 -prefMapHandle 1:293583 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {99bafcce-e05e-468a-8717-58c585d8612e} -parentPid 3941 -crashHelperPid 4005 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 7 tab
+ubuntu      2672  3.5  7.9 4002100 276152 ?      Ssl  01:43   0:49 /usr/bin/gnome-shell --mode=ubuntu
+ubuntu      3517  1.9  4.9 1695604 173964 ?      Sl   01:43   0:26 /usr/bin/ptyxis --gapplication-service
+ubuntu      4088  0.7  4.0 2684320 142240 ?      Sl   02:04   0:01 /snap/firefox/8763/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:35519 -prefMapHandle 1:293583 -jsInitHandle 2:161776 -parentBuildID 20260814105733 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {26cf9a00-b382-4a4e-93a2-8222f6d9b9ca} -parentPid 3941 -crashHelperPid 4005 -crashHelper 6 -crashReporter 7 -greomni /snap/firefox/8763/usr/lib/firefox/omni.ja -appomni /snap/firefox/8763/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/8763/usr/lib/firefox/browser 3 tab
+================================
